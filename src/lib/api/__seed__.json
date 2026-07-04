@@ -1,0 +1,413 @@
+{
+  "records": {
+    "games": [
+      {
+        "game_id": "ae303b15-03e5-4c11-981a-ad455fc4ffff",
+        "room_code": "7XQF2K",
+        "status": "playing",
+        "player_number": 717,
+        "id": "df8b8549-6bca-453b-881d-2ff18113ffff",
+        "round": 9,
+        "cards_this_round": 3,
+        "trump_suit": "Spades",
+        "dealer": "player2",
+        "turn": "player2",
+        "current_trick_number": 2,
+        "bids": {
+          "player1": 2,
+          "player2": 1
+        },
+        "tricks_won": {
+          "player1": 1,
+          "player2": 0
+        },
+        "scores": {
+          "player1": 100,
+          "player2": 20
+        },
+        "history": [
+          {
+            "round": 1,
+            "cardsThisRound": 7,
+            "trumpSuit": "Spades",
+            "dealer": "player2",
+            "bids": {
+              "player1": 3,
+              "player2": 2
+            },
+            "tricksWon": {
+              "player1": 3,
+              "player2": 4
+            },
+            "pointsEarned": {
+              "player1": 30,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 30,
+              "player2": 0
+            }
+          },
+          {
+            "round": 2,
+            "cardsThisRound": 6,
+            "trumpSuit": "Hearts",
+            "dealer": "player1",
+            "bids": {
+              "player1": 2,
+              "player2": 3
+            },
+            "tricksWon": {
+              "player1": 2,
+              "player2": 4
+            },
+            "pointsEarned": {
+              "player1": 20,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 50,
+              "player2": 0
+            }
+          },
+          {
+            "round": 3,
+            "cardsThisRound": 5,
+            "trumpSuit": "Clubs",
+            "dealer": "player2",
+            "bids": {
+              "player1": 1,
+              "player2": 3
+            },
+            "tricksWon": {
+              "player1": 1,
+              "player2": 4
+            },
+            "pointsEarned": {
+              "player1": 10,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 60,
+              "player2": 0
+            }
+          },
+          {
+            "round": 4,
+            "cardsThisRound": 4,
+            "trumpSuit": "Diamonds",
+            "dealer": "player1",
+            "bids": {
+              "player1": 2,
+              "player2": 1
+            },
+            "tricksWon": {
+              "player1": 2,
+              "player2": 2
+            },
+            "pointsEarned": {
+              "player1": 20,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 80,
+              "player2": 0
+            }
+          },
+          {
+            "round": 5,
+            "cardsThisRound": 3,
+            "trumpSuit": "Spades",
+            "dealer": "player2",
+            "bids": {
+              "player1": 1,
+              "player2": 1
+            },
+            "tricksWon": {
+              "player1": 2,
+              "player2": 1
+            },
+            "pointsEarned": {
+              "player1": 0,
+              "player2": 10
+            },
+            "scoresAfter": {
+              "player1": 80,
+              "player2": 10
+            }
+          },
+          {
+            "round": 6,
+            "cardsThisRound": 2,
+            "trumpSuit": "Hearts",
+            "dealer": "player1",
+            "bids": {
+              "player1": 1,
+              "player2": 0
+            },
+            "tricksWon": {
+              "player1": 1,
+              "player2": 1
+            },
+            "pointsEarned": {
+              "player1": 10,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 90,
+              "player2": 10
+            }
+          },
+          {
+            "round": 7,
+            "cardsThisRound": 1,
+            "trumpSuit": "Clubs",
+            "dealer": "player2",
+            "blind": true,
+            "bids": {
+              "player1": 0,
+              "player2": 0
+            },
+            "tricksWon": {
+              "player1": 1,
+              "player2": 0
+            },
+            "pointsEarned": {
+              "player1": 0,
+              "player2": 10
+            },
+            "scoresAfter": {
+              "player1": 90,
+              "player2": 20
+            }
+          },
+          {
+            "round": 8,
+            "cardsThisRound": 2,
+            "trumpSuit": "Diamonds",
+            "dealer": "player1",
+            "bids": {
+              "player1": 1,
+              "player2": 2
+            },
+            "tricksWon": {
+              "player1": 1,
+              "player2": 1
+            },
+            "pointsEarned": {
+              "player1": 10,
+              "player2": 0
+            },
+            "scoresAfter": {
+              "player1": 100,
+              "player2": 20
+            }
+          }
+        ],
+        "trick": {
+          "player1": "AS",
+          "player2": null
+        },
+        "last_trick": {
+          "player1": "KH",
+          "player2": "QH",
+          "leadSuit": "Hearts",
+          "winner": "player1"
+        },
+        "last_reveal": null,
+        "p1_ready_next": 0,
+        "p2_ready_next": 0,
+        "created_at": "2026-07-04T09:42:10.000Z",
+        "updated_at": "2026-07-04T10:16:05.000Z"
+      }
+    ],
+    "game_events": [
+      {
+        "id": "7f08b6ab-0373-4863-b129-bf422154ffff",
+        "event_type": "trick_completed",
+        "payload": {
+          "round": 9,
+          "trickNumber": 1,
+          "leadSuit": "Hearts",
+          "trumpSuit": "Spades",
+          "cardsPlayed": {
+            "player1": "KH",
+            "player2": "QH"
+          },
+          "winner": "player1",
+          "tricksWonAfter": {
+            "player1": 1,
+            "player2": 0
+          }
+        },
+        "created_at": "2026-07-04T10:15:32.000Z",
+        "updated_at": "2026-07-04T10:15:32.000Z"
+      }
+    ],
+    "player_hands": [
+      {
+        "id": "4ebd2b12-4797-4f97-a6dc-4db51757ffff",
+        "cards": [
+          "10H",
+          "7D"
+        ],
+        "created_at": "2026-07-04T09:42:10.000Z",
+        "updated_at": "2026-07-04T10:15:48.000Z"
+      }
+    ]
+  },
+  "routes": {
+    "GET /games/state": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "singleton",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "room_code": "string",
+          "status": "string",
+          "round": "number",
+          "cards_this_round": "number",
+          "trump_suit": "string",
+          "dealer": "string",
+          "turn": "string",
+          "current_trick_number": "number",
+          "bids": "object",
+          "tricks_won": "object",
+          "scores": "object",
+          "history": "object[]",
+          "trick": "object[]",
+          "last_trick": "object",
+          "last_reveal": "object",
+          "p1_ready_next": "boolean",
+          "p2_ready_next": "boolean",
+          "my_hand": "string[]",
+          "blind_opponent_card": "string"
+        }
+      },
+      "fileName": "get_state.json",
+      "pathTemplate": "/games/state",
+      "pathParams": []
+    },
+    "POST /games/create-room": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "create",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "room_code": "string",
+          "status": "string",
+          "player_number": "number"
+        }
+      },
+      "fileName": "post_create_room.json",
+      "pathTemplate": "/games/create-room",
+      "pathParams": []
+    },
+    "POST /games/join-room": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "custom",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "room_code": "string",
+          "status": "string",
+          "player_number": "number"
+        }
+      },
+      "fileName": "post_join_room.json",
+      "pathTemplate": "/games/join-room",
+      "pathParams": []
+    },
+    "POST /games/next-round": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "custom",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "status": "string",
+          "round": "number",
+          "p1_ready_next": "boolean",
+          "p2_ready_next": "boolean"
+        }
+      },
+      "fileName": "post_next_round.json",
+      "pathTemplate": "/games/next-round",
+      "pathParams": []
+    },
+    "POST /games/play-card": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "custom",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "status": "string",
+          "trick": "object[]",
+          "tricks_won": "object",
+          "turn": "string",
+          "last_trick": "object"
+        }
+      },
+      "fileName": "post_play_card.json",
+      "pathTemplate": "/games/play-card",
+      "pathParams": []
+    },
+    "POST /games/submit-bid": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "custom",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "status": "string",
+          "bids": "object",
+          "turn": "string"
+        }
+      },
+      "fileName": "post_submit_bid.json",
+      "pathTemplate": "/games/submit-bid",
+      "pathParams": []
+    },
+    "POST /games/submit-bid-blind": {
+      "entity": "games",
+      "storeKey": "games",
+      "action": "custom",
+      "responseShape": {
+        "message": "string",
+        "data": {
+          "game_id": "string",
+          "status": "string",
+          "bids": "object",
+          "last_trick": "object",
+          "scores": "object"
+        }
+      },
+      "fileName": "post_submit_bid_blind.json",
+      "pathTemplate": "/games/submit-bid-blind",
+      "pathParams": []
+    }
+  },
+  "searchFields": {
+    "games": [
+      "room_code",
+      "status"
+    ],
+    "game_events": [],
+    "player_hands": []
+  },
+  "primaryKey": {
+    "game_events": "id",
+    "games": "id",
+    "player_hands": "id"
+  }
+}
