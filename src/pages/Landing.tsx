@@ -171,7 +171,6 @@ export default function Landing() {
 
                             {/* Decorative counter-card behind */}
                             <div className="pointer-events-none absolute -right-6 -top-8 -z-10 h-40 w-28 rotate-[14deg] rounded-xl bg-gradient-to-br from-amber-300 to-amber-500 shadow-2xl ring-2 ring-amber-200/40" />
-                            <div className="pointer-events-none absolute -bottom-6 -left-6 -z-10 h-32 w-24 -rotate-[12deg] rounded-xl bg-gradient-to-br from-emerald-700 to-emerald-900 shadow-2xl ring-2 ring-emerald-400/30" />
                         </div>
                     </div>
                 </div>
